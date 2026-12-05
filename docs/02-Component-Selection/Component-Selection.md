@@ -46,7 +46,7 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 
 | Solution | Pros | Cons |
 |---|---|---|
-| <img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  **Option 1:** [PUI Audio AS04008PO-2-WR-R 8 Ω speaker (40 × 28 mm)](https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r) <br> $3.57 / each | • 8 Ω impedance matches the LM386's rated 8 Ω load <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet | • Highest cost of the three options <br> • Weaker low-frequency response (below 450 Hz) because of its small size |
+| <img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  **Option 1:** [PUI Audio AS04008PO-2-WR-R 8 Ω speaker (40 × 28 mm)](https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r) <br> $6.78 / each | • 8 Ω impedance matches the LM386's rated 8 Ω load <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet | • Highest cost of the three options <br> • Weaker low-frequency response (below 450 Hz) because of its small size |
 | Solutions | Pros | Cons |
 | <img width="639" height="635" alt="Screenshot 2026-10-16 163531" src="https://github.com/user-attachments/assets/9c2caec5-a788-4f2e-b0a8-66886f98ece4" /> **Option 2:** [Adafruit 3923 Mini Oval Speaker – 8 Ω 1 W](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3923/9658610) <br> $2.60 / each | • 8 Ω, 1 W, a good match for the amplifier <br> • Comes with a pre-attached 2-pin cable (Molex PicoBlade) <br> • Low cost and compact | • Less detailed specifications (no published SPL or frequency response) <br> • Less detailed datasheet makes it harder to verify loudness <br> • Connector needs a matching header on the PCB, or the wires must be cut |
 | Solution | Pros | Cons |
@@ -54,7 +54,7 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 
 **Choice:** Option 1, the PUI Audio AS04008PO-2-WR-R
 
-**Rationale:** The 8 Ω impedance matches the LM386’s rated load. Its 1 W rating (2 W maximum) is about three times the LM386’s 325 mW output, so it can never be overdriven. At 84 dB SPL it is loud enough to get a pet’s attention across a room, and its small 40 × 28 mm size fits inside the feeder. It costs a little more than the Adafruit options, but it has the most complete datasheet for designing the board.
+**Rationale:** The 8 Ω impedance matches the LM386’s rated load. Its 1 W rating (2 W maximum) is about three times the LM386’s 325 mW output, so it can never be overdriven. At 84 dB SPL it is loud enough to get a pet’s attention across a room, and its small 40 × 28 mm size fits inside the feeder. It costs more than the Adafruit options, but it has the most complete datasheet for designing the board.
 
 ---
 
@@ -88,9 +88,9 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 | Solution | Pros | Cons |
 | <img width="233" height="227" alt="Screenshot 2026-10-16 164657" src="https://github.com/user-attachments/assets/2b19e82e-3a37-42c0-b7ef-7eb813b55866" /> **Option 3:** [Energizer 522 9V alkaline battery](https://www.jameco.com/z/ALK-9V-522-Energizer-9V-Energizer-reg-Alkaline-Battery_198731.html) <br> $2.95 / each | • Portable; no outlet needed <br> • Keeps working during power outages <br> • Cheapest up-front cost | • Only about 600 mAh, which is about 1.4 hours at my worst-case load <br> • Voltage drops as it discharges <br> • Needs frequent replacement, which is impractical for a pet feeder that runs all day |
 
-**Choice:** Option 1, the Adafruit 63 9V 1A wall adapter
+**Choice:** 9V 2A wall adapter (class-provided)
 
-**Rationale:** A pet feeder runs continuously, so a wall supply makes more sense than a battery. A 9V battery would last only about 1.4 hours at worst-case load. The Adafruit adapter provides 9V at 1 A, which is more than twice the 0.44 A my regulator draws at worst case, so it has plenty of headroom. It is UL listed, uses a standard barrel plug, and costs half as much as the CUI adapter. A 9V supply was chosen over 12V because it keeps the L7805's heat lower.
+**Rationale:** A pet feeder runs continuously, so a wall supply makes more sense than a battery. A 9V battery would last only about 1.4 hours at worst-case load. The Adafruit 63 was my original selection because its 9V, 1 A output is more than twice the 0.44 A my regulator draws at worst case. For the final build, I used the 9V wall adapter provided by the class, which meets the same requirements, so no supply needed to be purchased. A 9V supply was chosen over 12V because it keeps the L7805's heat lower.
 
 ---
 
@@ -100,10 +100,10 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 |---|---|---|---|
 | Microcontroller | PIC18F57Q43 Curiosity Nano | Microchip | Provided by class |
 | Audio Amplifier | LM386N-1/NOPB | Texas Instruments | $1.18 |
-| Speaker | AS04008PO-2-WR-R | PUI Audio | $3.57 |
+| Speaker | AS04008PO-2-WR-R | PUI Audio | $6.78 |
 | Voltage Regulator | L7805CV | STMicroelectronics | $1.08 |
-| Power Supply | 9 VDC 1000 mA adapter (63) | Adafruit | $8.95 |
-| **Total** | | | **$14.78** |
+| Power Supply | 9V 2A wall adapter | Class provided | Provided by class |
+| **Total** | | | **$9.04** |
 
 *Prices are quantity-1 prices checked in October 2026 and may change. Passive components, connectors and headers are listed on the BOM page.*
 ---
