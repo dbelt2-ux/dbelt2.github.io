@@ -1,8 +1,5 @@
 ---
-title: Welcome
-tags:
-- tag1
-- tag2
+Welcome
 ---
 <center>
 <font size= "6"> Donovan Belt Datasheet</font><br>
@@ -16,7 +13,7 @@ for<br>
 
 ## Introduction
 
-This datasheet documents my individual subsystem for Team 206's Automatic Pet Feeder: the **audio subsystem**. It covers how the subsystem was designed, from the block diagram and component selection through the power budget, schematic and bill of materials, so a reader can understand what the board does, how it connects to the rest of the team's system, and how it was built.
+This datasheet documents my individual subsystem for Team 206's Automatic Pet Feeder: the **audio subsystem**. It covers the full design process, from the block diagram and component selection through the power budget, schematic, PCB design and bill of materials, so a reader can understand what the board does, how it connects to the rest of the team's system, and how it was built and tested.
 
 ## Project Summary
 
@@ -32,10 +29,13 @@ For the full team design, see the [team report](https://asu-egr304-2026-f-206.gi
 
 ## My Contribution
 
-I designed, documented and will build the audio subsystem. Each section of this datasheet covers one stage of that work:
+I designed, built, tested and documented the audio subsystem. Each section of this datasheet covers one stage of that work:
 
-- Block Diagram: How my board is laid out and how it connects to AJ's board
-- Component Selection: The options compared for each major part, and why I chose the LM386 amplifier, PUI Audio speaker, L7805 regulator and 9V wall supply
-- Power Budget: Current draw on the 5V rail and confirmation that the regulator and supply can handle it
-- Schematic: The full circuit for the audio board
-- Bill of Materials: Every part on the board, where it comes from, and its datasheet
+- **Block Diagram:** How my board is laid out and how it connects to AJ's board
+- **Component Selection:** The options compared for each major part, and why I chose the LM386 amplifier, PUI Audio speaker, L7805 regulator and 9V wall supply
+- **Bill of Materials:** Every part on the board, where it comes from, and its datasheet
+- **Schematic:** The full circuit for the audio board
+- **Power Budget:** Current draw on the 5V rail and confirmation that the regulator and supply can handle it
+- **PCB Design:** The board layout, plus photos of the raw and finished PCB
+- **Hardware V2.0:** What I would improve in a second version of the board
+- **Resources:** Downloadable code project and design files
