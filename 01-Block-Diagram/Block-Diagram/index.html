@@ -924,7 +924,7 @@
 <p><strong>Power source:</strong> The subsystem is powered by a 9V, 1A unregulated wall supply, which feeds an L7805 voltage regulator that provides 5V at up to 1.5A.</p>
 <p><strong>Power levels:</strong> All components on the board run from the 5V regulated rail, including the PIC18F57Q43 Curiosity Nano and the LM386 audio amplifier. The 9V rail is used only as the input to the regulator.</p>
 <p><strong>Sensors:</strong> This subsystem has no sensors of its own. Its inputs are two digital signals from AJ's board, which tell it when to play a sound.</p>
-<p><strong>Actuator:</strong> An 8 Ω PUI Audio speaker, driven by an LM386 audio amplifier. The microcontroller generates tones using its PWM1 peripheral on pin RC3. The amplifier boosts that signal and drives the speaker over two pins.</p>
+<p><strong>Actuator:</strong> An 8 Ω PUI Audio speaker, driven by an LM386 audio amplifier. The microcontroller generates tones by switching pin RC3 on and off in software, creating a square wave. The amplifier boosts that signal and drives the speaker over two pins.</p>
 <p><strong>Team connections:</strong> My board connects only to AJ's board, which acts as the hub of our team's design. The two boards are linked by an 8-pin ribbon cable:</p>
 <table>
 <thead>
@@ -964,8 +964,8 @@
 </table>
 <p>Both signals are 5V digital, one pin each. Every ribbon cable pin connects directly to a microcontroller pin, not to a sensor or actuator.</p>
 <h2 id="block-diagram">Block Diagram</h2>
-<p><img width="1234" height="1500" alt="block-diagram" src="https://github.com/user-attachments/assets/066ae5aa-8007-4836-b899-cf5d4f1e6f0f" /></p>
-<p><strong>Source files:</strong> <a href="https://github.com/user-attachments/files/35899604/block-diagram-source.zip">Block-diagram-source.zip</a></p>
+<p><img width="1234" height="1500" alt="block-diagram (1)" src="https://github.com/user-attachments/assets/43612203-29f3-44c5-a034-70b263ff84b4" /></p>
+<p><strong>Source files:</strong> <a href="https://github.com/user-attachments/files/35900451/block-diagram-source.zip">block-diagram-source.zip</a></p>
 <h2 id="how-each-block-meets-the-product-requirements">How Each Block Meets the Product Requirements</h2>
 <table>
 <thead>
