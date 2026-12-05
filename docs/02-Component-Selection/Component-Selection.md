@@ -46,13 +46,13 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 
 | Solution | Pros | Cons |
 |---|---|---|
-| <img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  **Option 1:** [PUI Audio AS04008PO-2-R 8 Ω speaker (40 × 28 mm)](https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r) <br> $3.57 / each | • 8 Ω impedance matches the PAM8302A's 1.5 W rating <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet | • Highest cost of the three options <br> • Weaker low-frequency response (below 450 Hz) because of its small size |
+| <img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  **Option 1:** [PUI Audio AS04008PO-2-WR-R 8 Ω speaker (40 × 28 mm)](https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r) <br> $3.57 / each | • 8 Ω impedance matches the LM386's rated 8 Ω load <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet | • Highest cost of the three options <br> • Weaker low-frequency response (below 450 Hz) because of its small size |
 | Solutions | Pros | Cons |
 | <img width="639" height="635" alt="Screenshot 2026-10-16 163531" src="https://github.com/user-attachments/assets/9c2caec5-a788-4f2e-b0a8-66886f98ece4" /> **Option 2:** [Adafruit 3923 Mini Oval Speaker – 8 Ω 1 W](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3923/9658610) <br> $2.60 / each | • 8 Ω, 1 W, a good match for the amplifier <br> • Comes with a pre-attached 2-pin cable (Molex PicoBlade) <br> • Low cost and compact | • Less detailed specifications (no published SPL or frequency response) <br> • Less detailed datasheet makes it harder to verify loudness <br> • Connector needs a matching header on the PCB, or the wires must be cut |
 | Solution | Pros | Cons |
 | <img width="817" height="565" alt="Screenshot 2026-10-16 163858" src="https://github.com/user-attachments/assets/35e72181-7283-4983-901e-3de846bfc913" /> **Option 3:** [Adafruit 1314 Speaker – 3" diameter, 4 Ω 3 W](https://www.adafruit.com/product/1314) <br> $1.95 / each | • Lowest cost <br> • Larger cone gives fuller, louder sound <br> • 3 W rating can't be overdriven by the amp | • 4 Ω load roughly doubles the LM386's output current and increases distortion; the LM386 is rated for 8 Ω <br> • 3" diameter is bulky inside the feeder <br> • Not RoHS compliant <br> • Minimal datasheet |
 
-**Choice:** Option 1, the PUI Audio AS04008PO-2-R
+**Choice:** Option 1, the PUI Audio AS04008PO-2-WR-R
 
 **Rationale:** The 8 Ω impedance matches the LM386’s rated load. Its 1 W rating (2 W maximum) is about three times the LM386’s 325 mW output, so it can never be overdriven. At 84 dB SPL it is loud enough to get a pet’s attention across a room, and its small 40 × 28 mm size fits inside the feeder. It costs a little more than the Adafruit options, but it has the most complete datasheet for designing the board.
 
@@ -64,15 +64,15 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 
 | Solution | Pros | Cons |
 |---|---|---|
-| <img width="539" height="500" alt="Screenshot 2026-10-16 163950" src="https://github.com/user-attachments/assets/b4dc94f5-395a-4773-8ba4-3fd7dc409b4a" /> **Option 1:** [Murata OKI-78SR-5/1.5-W36-C switching regulator, 5V 1.5A](https://www.mouser.com/c/?q=OKI-78SR-5%2F1.5-W36-C) <br> $6.00 / each | • Switching regulator, about 90% efficient, so little heat and no heatsink needed <br> • 1.5 A output gives plenty of margin over my about 0.5 A load <br> • Wide 7–36V input works with the 9V supply <br> • Drop-in pin replacement for a 7805 (3-pin through-hole SIP) <br> • Draws less current from the 9V supply than a linear regulator | • About 10× the cost of a 7805 <br> • Switching regulators add some output ripple and noise <br> • Taller package takes more vertical space |
+| <img width="539" height="500" alt="Screenshot 2026-10-16 163950" src="https://github.com/user-attachments/assets/b4dc94f5-395a-4773-8ba4-3fd7dc409b4a" /> **Option 1:** [Murata OKI-78SR-5/1.5-W36-C switching regulator, 5V 1.5A](https://www.mouser.com/c/?q=OKI-78SR-5%2F1.5-W36-C) <br> $6.00 / each | • Switching regulator, about 90% efficient, so little heat and no heatsink needed <br> • 1.5 A output gives plenty of margin over my about 0.5 A load <br> • Wide 7–36V input works with the 9V supply <br> • Drop-in pin replacement for a 7805 (3-pin through-hole SIP) <br> • Draws less current from the 9V supply than a linear regulator | • About 5–6× the cost of a 7805 <br> • Switching regulators add some output ripple and noise <br> • Taller package takes more vertical space |
 | Solution | Pros | Cons|
-| <img width="636" height="642" alt="Screenshot 2026-10-16 164355" src="https://github.com/user-attachments/assets/be3f9562-9700-4d84-a39f-54ef5b44fe65" /> **Option 2:** [STMicroelectronics L7805CV linear regulator, 5V 1.5A (TO-220)](https://www.digikey.com/en/products/result?keywords=L7805CV) <br> $0.60 / each | • Very cheap and easy to find <br> • Very simple circuit: only two capacitors needed <br> • Clean, low-noise output <br> • TO-220 through-hole is easy to solder | • Linear: wastes (9V − 5V) × load current as heat, about 1.8 W at my load <br> • Would need a heatsink to stay within safe temperature <br> • Draws the full load current from the 9V supply, so the supply works harder <br> • 2V dropout |
+| <img width="636" height="642" alt="Screenshot 2026-10-16 164355" src="https://github.com/user-attachments/assets/be3f9562-9700-4d84-a39f-54ef5b44fe65" /> **Option 2:** [STMicroelectronics L7805CV linear regulator, 5V 1.5A (TO-220)](https://www.digikey.com/en/products/result?keywords=L7805CV) <br> $1.08 / each | • Very cheap and easy to find <br> • Very simple circuit: only two capacitors needed <br> • Clean, low-noise output <br> • TO-220 through-hole is easy to solder | • Linear: wastes (9V − 5V) × load current as heat, about 1.8 W at my load <br> • Would need a heatsink to stay within safe temperature <br> • Draws the full load current from the 9V supply, so the supply works harder <br> • 2V dropout |
 | Solution | Pros | Cons |
 | <img width="1083" height="832" alt="Screenshot 2026-10-16 164415" src="https://github.com/user-attachments/assets/e2901568-3cb1-43ae-a300-42cf5241940b" /> **Option 3:** [Pololu D24V10F5 step-down regulator, 5V 1A](https://www.pololu.com/product/2831) <br> $12.95 / each | • 80–93% efficient switching regulator <br> • Very small module (18 × 13 mm) <br> • Very low quiescent current (about 200 µA) <br> • Has an enable pin | • Most expensive option <br> • 1 A output leaves less margin than the 1.5 A options <br> • It's a pre-built module, not a single component, so it takes header space on the PCB |
 
 **Choice:** Option 2, the STMicroelectronics L7805CV
 
-**Rationale:** My 5V rail needs about 429 mA including a 25% safety margin (see the Power Budget page), well under the L7805’s 1.5 A rating. A linear regulator produces a clean, low-noise output with no switching ripple, which matters for an audio circuit. The L7805 only needs input and output capacitors, comes in an easy-to-solder TO-220 package, and is the cheapest option ($1.08). It does waste about 1.8 W as heat at my worst-case load, so I am adding a TO-220 heatsink and using a 9V supply instead of 12V to keep that heat down. The OKI-78SR would run cooler, but it costs about 5–6× more. The Pololu module costs over 10× more and is a pre-built module instead of a single component.
+**Rationale:** My 5V rail needs about 429 mA including a 25% safety margin (see the Power Budget page), well under the L7805’s 1.5 A rating. A linear regulator produces a clean, low-noise output with no switching ripple, which matters for an audio circuit. The L7805 only needs input and output capacitors, comes in an easy-to-solder TO-220 package, and is the cheapest option ($1.08). It does waste about 1.8 W as heat at my worst-case load, so I used a 9V supply instead of 12V to keep that heat down. The board was built and tested without a heatsink; adding one is listed as a Version 2.0 improvement. The OKI-78SR would run cooler, but it costs about 5–6× more. The Pololu module costs over 10× more and is a pre-built module instead of a single component.
 
 ---
 
@@ -94,14 +94,30 @@ All of the components on this page belong to my individual subsystem: **Audio**.
 
 ---
 
-## Summary of Selected Components
+## Final Major Components
 
 | Block | Selected Part | Manufacturer | Unit Cost |
 |---|---|---|---|
+| Microcontroller | PIC18F57Q43 Curiosity Nano | Microchip | Provided by class |
 | Audio Amplifier | LM386N-1/NOPB | Texas Instruments | $1.18 |
-| Speaker | AS04008PO-2-R | PUI Audio | $3.57 |
+| Speaker | AS04008PO-2-WR-R | PUI Audio | $3.57 |
 | Voltage Regulator | L7805CV | STMicroelectronics | $1.08 |
 | Power Supply | 9 VDC 1000 mA adapter (63) | Adafruit | $8.95 |
 | **Total** | | | **$14.78** |
 
-*Prices are quantity-1 prices checked in October 2026 and may change.*
+*Prices are quantity-1 prices checked in October 2026 and may change. Passive components, connectors and headers are listed on the BOM page.*
+---
+
+## Microcontroller Pin Configuration (PIC18F57Q43)
+
+This project does not use MCC. All pins and the clock are configured directly in `main.c` using the PIC's registers (ANSEL = digital/analog, TRIS = input/output). The table below lists every pin and setting used by the audio subsystem.
+
+| Pin / Setting | Function | Direction | Purpose |
+|---|---|---|---|
+| Clock | Internal HFINTOSC, 64 MHz | — | System clock, set with `#pragma config RSTOSC = HFINTOSC_64MHZ` |
+| RC3 | Digital output (software square wave) | Output | Generates the chime and alert tones sent to the LM386 input |
+| RB0 | Digital input | Input | Feeding chime signal from AJ's board (ribbon pin 1) |
+| RB1 | Digital input | Input | Alert tone signal from AJ's board (ribbon pin 2) |
+| RD3 | Digital output | Output | Red debug LED, on while a sound is playing |
+| RD4 | Digital input | Input | Debug pushbutton, plays a steady 1 kHz test tone |
+| GND | — | — | Shared ground with AJ's board (ribbon pin 8) |
