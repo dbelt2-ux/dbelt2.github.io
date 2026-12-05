@@ -27,7 +27,7 @@
 
     
       
-        <title>Welcome - EGR 304 (Donovan Belt) Data Sheet</title>
+        <title>EGR 304 (Donovan Belt) Data Sheet</title>
       
     
     
@@ -81,7 +81,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#introduction" class="md-skip">
+        <a href="#welcome" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Welcome
+              Home
             
           </span>
         </div>
@@ -198,7 +198,7 @@
   
     
   
-  Welcome
+  Home
 
       </a>
     </li>
@@ -413,7 +413,7 @@
           
   
   <span class="md-ellipsis">
-    Welcome
+    Home
   </span>
   
 
@@ -424,7 +424,7 @@
         
   
   <span class="md-ellipsis">
-    Welcome
+    Home
   </span>
   
 
@@ -442,6 +442,15 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#welcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      Welcome
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#introduction" class="md-nav__link">
@@ -835,6 +844,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#welcome" class="md-nav__link">
+    <span class="md-ellipsis">
+      Welcome
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#introduction" class="md-nav__link">
     <span class="md-ellipsis">
       Introduction
@@ -884,8 +902,10 @@
   
 
 
-  <h1>Welcome</h1>
+  <h1>Home</h1>
 
+<hr />
+<h2 id="welcome">Welcome</h2>
 <p><center>
 <font size= "6"> Donovan Belt Datasheet</font><br>
 as part of<br>
@@ -895,7 +915,7 @@ for<br>
 <p><strong>Submission: December, 07, 2026</strong>
 </center></p>
 <h2 id="introduction">Introduction</h2>
-<p>This datasheet documents my individual subsystem for Team 206's Automatic Pet Feeder: the <strong>audio subsystem</strong>. It covers how the subsystem was designed, from the block diagram and component selection through the power budget, schematic and bill of materials, so a reader can understand what the board does, how it connects to the rest of the team's system, and how it was built.</p>
+<p>This datasheet documents my individual subsystem for Team 206's Automatic Pet Feeder: the <strong>audio subsystem</strong>. It covers the full design process, from the block diagram and component selection through the power budget, schematic, PCB design and bill of materials, so a reader can understand what the board does, how it connects to the rest of the team's system, and how it was built and tested.</p>
 <h2 id="project-summary">Project Summary</h2>
 <p>The Automatic Pet Feeder dispenses food on a schedule, monitors how much food is left, and alerts the owner and the pet with light and sound. The system is split across three boards, each controlled by its own PIC18F57Q43 Curiosity Nano and connected by 8-pin ribbon cables:</p>
 <ul>
@@ -906,13 +926,16 @@ for<br>
 <p>My board receives two digital signals from AJ's board over the ribbon cable, one for a feeding chime and one for an alert. The PIC generates the tone with PWM, and an LM386 amplifier drives an 8 Ω speaker. This gives the feeder an audible cue when food is dispensed or when the food level is low.</p>
 <p>For the full team design, see the <a href="https://asu-egr304-2026-f-206.github.io/">team report</a>.</p>
 <h2 id="my-contribution">My Contribution</h2>
-<p>I designed, documented and will build the audio subsystem. Each section of this datasheet covers one stage of that work:</p>
+<p>I designed, built, tested and documented the audio subsystem. Each section of this datasheet covers one stage of that work:</p>
 <ul>
-<li>Block Diagram: How my board is laid out and how it connects to AJ's board</li>
-<li>Component Selection: The options compared for each major part, and why I chose the LM386 amplifier, PUI Audio speaker, L7805 regulator and 9V wall supply</li>
-<li>Power Budget: Current draw on the 5V rail and confirmation that the regulator and supply can handle it</li>
-<li>Schematic: The full circuit for the audio board</li>
-<li>Bill of Materials: Every part on the board, where it comes from, and its datasheet</li>
+<li><strong>Block Diagram:</strong> How my board is laid out and how it connects to AJ's board</li>
+<li><strong>Component Selection:</strong> The options compared for each major part, and why I chose the LM386 amplifier, PUI Audio speaker, L7805 regulator and 9V wall supply</li>
+<li><strong>Bill of Materials:</strong> Every part on the board, where it comes from, and its datasheet</li>
+<li><strong>Schematic:</strong> The full circuit for the audio board</li>
+<li><strong>Power Budget:</strong> Current draw on the 5V rail and confirmation that the regulator and supply can handle it</li>
+<li><strong>PCB Design:</strong> The board layout, plus photos of the raw and finished PCB</li>
+<li><strong>Hardware V2.0:</strong> What I would improve in a second version of the board</li>
+<li><strong>Resources:</strong> Downloadable code project and design files</li>
 </ul>
 
 
@@ -920,9 +943,6 @@ for<br>
 
 
 
-
-  
-  
 
 
 
