@@ -532,6 +532,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -876,6 +885,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -902,11 +920,11 @@
   <h1>Individual Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
-<p>This block diagram aims to show the audio subsystem of Team 206's automated pet feeder. It lays out how the hardware on my board is connected, which microcontroller pins and peripherals are going to be used, and how my board communicates with my teammates' boards. It will be updated with final part numbers before the design review.</p>
-<p><strong>Power source:</strong> The subsystem is powered by a 9V, 1A unregulated supply, which feeds a voltage regulator that provides 5V at up to 1.5A.</p>
-<p><strong>Power levels:</strong> All components on the board run from the 5V regulated rail, including the PIC18F57Q43 Curiosity Nano and the audio amplifier. The 9V rail is used only as the input to the regulator.</p>
+<p>This block diagram shows the final audio subsystem of Team 206's Automatic Pet Feeder. It lays out how the hardware on my board is connected, which microcontroller pins and peripherals are used, and how my board communicates with my teammates' boards.</p>
+<p><strong>Power source:</strong> The subsystem is powered by a 9V, 1A unregulated wall supply, which feeds an L7805 voltage regulator that provides 5V at up to 1.5A.</p>
+<p><strong>Power levels:</strong> All components on the board run from the 5V regulated rail, including the PIC18F57Q43 Curiosity Nano and the LM386 audio amplifier. The 9V rail is used only as the input to the regulator.</p>
 <p><strong>Sensors:</strong> This subsystem has no sensors of its own. Its inputs are two digital signals from AJ's board, which tell it when to play a sound.</p>
-<p><strong>Actuator:</strong> An 8 Ω speaker, driven by a class-D audio amplifier. The microcontroller generates tones using its PWM1 peripheral on pin RC3. The amplifier boosts that signal and drives the speaker over two pins.</p>
+<p><strong>Actuator:</strong> An 8 Ω PUI Audio speaker, driven by an LM386 audio amplifier. The microcontroller generates tones using its PWM1 peripheral on pin RC3. The amplifier boosts that signal and drives the speaker over two pins.</p>
 <p><strong>Team connections:</strong> My board connects only to AJ's board, which acts as the hub of our team's design. The two boards are linked by an 8-pin ribbon cable:</p>
 <table>
 <thead>
@@ -946,7 +964,50 @@
 </table>
 <p>Both signals are 5V digital, one pin each. Every ribbon cable pin connects directly to a microcontroller pin, not to a sensor or actuator.</p>
 <h2 id="block-diagram">Block Diagram</h2>
-<p><img width="617" height="751" alt="Donovan_Block_Diagram drawio (1)" src="https://github.com/user-attachments/assets/6fbd3c8a-8eec-4152-a1f5-37b715828492" /></p>
+<p><img width="1234" height="1500" alt="block-diagram" src="https://github.com/user-attachments/assets/066ae5aa-8007-4836-b899-cf5d4f1e6f0f" /></p>
+<p><strong>Source files:</strong> <a href="https://github.com/user-attachments/files/35899604/block-diagram-source.zip">Block-diagram-source.zip</a></p>
+<h2 id="how-each-block-meets-the-product-requirements">How Each Block Meets the Product Requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it does</th>
+<th>Product requirement it supports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9V wall supply</td>
+<td>Provides power from a standard outlet</td>
+<td>The feeder runs continuously from wall power without batteries that need replacing</td>
+</tr>
+<tr>
+<td>L7805 regulator</td>
+<td>Steps 9V down to a stable 5V rail</td>
+<td>All electronics receive the safe, stable voltage they are rated for</td>
+</tr>
+<tr>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Reads the two signals from AJ's board and generates tones with PWM</td>
+<td>Each subsystem is controlled by its own PIC microcontroller, as required by the course</td>
+</tr>
+<tr>
+<td>Ribbon cable connection (RB0, RB1, GND)</td>
+<td>Receives "feeding" and "alert" commands from the hub board</td>
+<td>The subsystems communicate so the feeder works as one system</td>
+</tr>
+<tr>
+<td>LM386 amplifier</td>
+<td>Boosts the PWM signal to a level that can drive a speaker</td>
+<td>The chime and alerts are loud enough for the pet and owner to hear</td>
+</tr>
+<tr>
+<td>8 Ω PUI Audio speaker</td>
+<td>Plays the feeding chime and alert tone</td>
+<td>The feeder gives an audible cue when food is dispensed and when food is low</td>
+</tr>
+</tbody>
+</table>
 
 
 
