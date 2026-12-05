@@ -82,6 +82,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#resources" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -836,6 +841,19 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Resources
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -846,6 +864,43 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Code
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-design-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      Other Design Files
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -932,6 +987,34 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Code
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-design-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      Other Design Files
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -954,7 +1037,26 @@
   
 
 
-  <h1>Resources</h1>
+<h1 id="resources">Resources</h1>
+<h2 id="microcontroller-code">Microcontroller Code</h2>
+<p>The final MPLAB X project for the audio subsystem runs on the PIC18F57Q43 Curiosity Nano and is written in C (XC8 compiler). It does not use MCC; all pins and the clock are configured directly in <code>main.c</code>.</p>
+<p><strong>What the code does:</strong></p>
+<ul>
+<li>Generates tones by switching RC3 on and off in software to make a square wave, which the LM386 amplifies to drive the speaker.</li>
+<li>Plays a two-note "ding-dong" feeding chime (1000 Hz, then 750 Hz) when AJ's board sets ribbon pin 1 (RB0) high.</li>
+<li>Plays three short 2000 Hz alert beeps when AJ's board sets ribbon pin 2 (RB1) high.</li>
+<li>Uses edge detection so each sound plays once per event, even if AJ's board holds the pin high.</li>
+<li>Lights the red debug LED (RD3) while a sound plays, and plays a steady 1 kHz test tone while the debug button (RD4) is held.</li>
+</ul>
+<p><a href="https://github.com/user-attachments/files/35919915/DB_Audio_Code.zip">Download the MPLAB X project (.zip)</a></p>
+<h2 id="other-design-files">Other Design Files</h2>
+<p>All other design files are on their own pages:</p>
+<ul>
+<li>Block diagram source files: Block Diagram page</li>
+<li>Power budget spreadsheet: Power Budget page</li>
+<li>Schematic PDF and KiCad project: Schematic page</li>
+<li>PCB layout, KiCad project and Gerber files: PCB Design page</li>
+</ul>
 
 
 
@@ -962,7 +1064,8 @@
 
 
 
-
+  
+  
 
 
 
