@@ -15,7 +15,7 @@ This block diagram shows the final audio subsystem of Team 206's Automatic Pet F
 
 **Sensors:** This subsystem has no sensors of its own. Its inputs are two digital signals from AJ's board, which tell it when to play a sound.
 
-**Actuator:** An 8 Ω PUI Audio speaker, driven by an LM386 audio amplifier. The microcontroller generates tones using its PWM1 peripheral on pin RC3. The amplifier boosts that signal and drives the speaker over two pins.
+**Actuator:** An 8 Ω PUI Audio speaker, driven by an LM386 audio amplifier. The microcontroller generates tones by switching pin RC3 on and off in software, creating a square wave. The amplifier boosts that signal and drives the speaker over two pins.
 
 **Team connections:** My board connects only to AJ's board, which acts as the hub of our team's design. The two boards are linked by an 8-pin ribbon cable:
 
@@ -30,10 +30,12 @@ Both signals are 5V digital, one pin each. Every ribbon cable pin connects direc
 
 ## Block Diagram
 
-<img width="1234" height="1500" alt="block-diagram" src="https://github.com/user-attachments/assets/066ae5aa-8007-4836-b899-cf5d4f1e6f0f" />
+<img width="1234" height="1500" alt="block-diagram (1)" src="https://github.com/user-attachments/assets/43612203-29f3-44c5-a034-70b263ff84b4" />
 
 
-**Source files:** [Block-diagram-source.zip](https://github.com/user-attachments/files/35899604/block-diagram-source.zip)
+
+**Source files:** [block-diagram-source.zip](https://github.com/user-attachments/files/35900451/block-diagram-source.zip)
+
 
 
 ## How Each Block Meets the Product Requirements
