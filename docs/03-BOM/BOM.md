@@ -7,10 +7,12 @@ tags:
 
 ## Overview
 
-This Bill of Materials lists every component in my audio subsystem schematic (DB_Audio_Subsystem, Rev 1), plus the supporting hardware needed to build and debug the board: IC socket, headers, jumper shunts, test points, heatsink and cabling. Parts are grouped by supplier. Order quantities cover one breadboard prototype, one PCB and 1–2 spares per part. Parts available in Peralta 109 or handed out in class are listed but not purchased.
+This Bill of Materials lists every component in my audio subsystem schematic (DB_Audio_Subsystem, Rev 1), plus the supporting hardware needed to build and debug the board: IC socket, headers, jumper shunts, test points, and cabling. Parts are grouped by supplier. Order quantities cover one breadboard prototype, one PCB and 1–2 spares per part. Parts available in Peralta 109 or handed out in class are listed but not purchased.
 
 - **DigiKey order:** 13 line items, **$50.81** subtotal
-- **Purchased parts cost per board:** $16.98
+- **Purchased parts cost per board:** $15.26 (heatsink not installed)
+
+[Download the BOM spreadsheet (.xlsx)](https://github.com/user-attachments/files/35918455/BOM.xlsx)
 
 ## Purchased from DigiKey
 
@@ -18,7 +20,7 @@ This Bill of Materials lists every component in my audio subsystem schematic (DB
 |---|---|---|---|---|---|---|---|
 | Audio amplifier IC, 325 mW, 8-pin DIP | 1 | $1.180 | Texas Instruments | LM386N-1/NOPB | [296-44414-5-ND](https://www.digikey.com/en/products/result?keywords=296-44414-5-ND) | 3 | U3 |
 | 5V 1.5A linear voltage regulator, TO-220 | 1 | $1.080 | STMicroelectronics | L7805CV | [497-1443-5-ND](https://www.digikey.com/en/products/result?keywords=497-1443-5-ND) | 3 | U1 |
-| Heatsink for TO-220, 24.4 °C/W | 1 | $1.720 | Aavid (Boyd) | 577202B00000G | [HS107-ND](https://www.digikey.com/en/products/result?keywords=HS107-ND) | 4 | HS1 |
+| Heatsink for TO-220, 24.4 °C/W | 1 | $1.720 | Aavid (Boyd) | 577202B00000G | [HS107-ND](https://www.digikey.com/en/products/result?keywords=HS107-ND) | 4 | HS1 (not installed, see hardware V2.0) |
 | Speaker, 8 Ω, 1 W (2 W max), 84 dB, wire leads | 1 | $6.780 | PUI Audio | AS04008PO-2-WR-R | [668-1114-ND](https://www.digikey.com/en/products/result?keywords=668-1114-ND) | 2 | J3 (speaker) |
 | Trimmer potentiometer, 10 kΩ, 0.5 W, top adjust | 1 | $1.820 | Bourns | 3386P-1-103LF | [3386P-103LF-ND](https://www.digikey.com/en/products/result?keywords=3386P-103LF-ND) | 3 | RV1 |
 | Shrouded box header, 2x4, 2.54 mm, vertical | 1 | $1.030 | Würth Elektronik | 61200821621 | [732-5395-ND](https://www.digikey.com/en/products/result?keywords=732-5395-ND) | 3 | J2 |
@@ -53,7 +55,7 @@ This Bill of Materials lists every component in my audio subsystem schematic (DB
 | Male header strip, 1x40, 2.54 mm (cut to size) | 1 | — | — | PRLTA 109 | 2 | J3, J4, JP1, JP2 |
 | Male header, 2x12, 2.54 mm (optional, unused GPIO) | 1 | — | — | PRLTA 109 | 1 | J5 |
 | Female header, 1x2 (speaker wire connector) | 1 | — | — | PRLTA 109 | 2 | J3 (speaker plug) |
-| Screw and nut, #4-40 (heatsink mounting) | 1 | — | — | PRLTA 109 | 2 | HS1 |
+| Screw and nut, #4-40 (heatsink mounting) | 1 | — | — | PRLTA 109 | 2 | HS1 (not installed) |
 | 9V wall power supply | 1 | — | — | Class kit | 1 | J1 (power) |
 | 2x4 IDC ribbon cable to teammate's board | 1 | — | — | Team | 1 | J2 (cable) |
 
