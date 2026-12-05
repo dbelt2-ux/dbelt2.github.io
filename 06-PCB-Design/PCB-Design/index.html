@@ -758,6 +758,24 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#kicad-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      KiCad Layout
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#physical-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      Physical Board
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resources" class="md-nav__link">
     <span class="md-ellipsis">
       Resources
@@ -874,6 +892,24 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#kicad-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      KiCad Layout
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#physical-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      Physical Board
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resources" class="md-nav__link">
     <span class="md-ellipsis">
       Resources
@@ -907,7 +943,7 @@
 
 <h1 id="pcb-design">PCB Design</h1>
 <h2 id="overview">Overview</h2>
-<p>This is the printed circuit board for the <strong>audio subsystem</strong> of Team 206's pet feeder. It was laid out in KiCad and is milled on the LPKF ProtoMat S63 in Peralta 109.</p>
+<p>This is the printed circuit board for the <strong>audio subsystem</strong> of Team 206's pet feeder. It was laid out in KiCad, milled on the LPKF ProtoMat S63 in Peralta 109, then hand-soldered and tested.</p>
 <p><strong>Board specifications</strong></p>
 <table>
 <thead>
@@ -938,7 +974,7 @@
 <td>0.381 mm (15 mil)</td>
 </tr>
 <tr>
-<td>Power traces (+5 V and 9–12 V input)</td>
+<td>Power traces (+5 V and 9 V input)</td>
 <td>1.016 mm (40 mil)</td>
 </tr>
 <tr>
@@ -959,19 +995,33 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Layout:</strong>
-- The <strong>Curiosity Nano</strong> sits on the left edge, with its USB end hanging over the top of the board so the programming cable can plug in. It mounts in female headers using a custom footprint (<code>DB_Curiosity_Nano</code>) from my own footprint library, <code>DB_Audio_FP</code>.
-- The <strong>2x12 GPIO breakout (J5)</strong> is right next to the Nano. Its pins are ordered to match the Nano's pin order, so most connections are short, straight traces.
-- The <strong>power section</strong> (barrel jack, fuse, L7805 regulator with heatsink) is in the bottom-right corner. Its 9–12 V input and 5 V traces are 40 mil wide.
-- The <strong>audio section</strong> (LM386, volume pot, filter and output parts) is in the top-right, and the speaker header (J3) is on the right edge.
-- The <strong>ribbon header (J2)</strong> to the team hub board is on the top edge.
-- The <strong>debug parts</strong> (debug LED, power LED, button, test points) are along the bottom.
-<strong>Routing:</strong> Right-side Nano pins are routed on the bottom layer. Left-side pins are routed on the top layer around the end of the Nano. Every trace stays on one layer, so the board has no vias. The total current draw is well under 500 mA, so 40 mil power traces are enough for 0.5 oz copper.</p>
+<p><strong>Layout:</strong></p>
+<ul>
+<li>The <strong>Curiosity Nano</strong> sits on the left edge, with its USB end hanging over the top of the board so the programming cable can plug in. It mounts in female headers using a custom footprint (<code>DB_Curiosity_Nano</code>) from my own footprint library, <code>DB_Audio_FP</code>.</li>
+<li>The <strong>2x12 GPIO breakout (J5)</strong> is right next to the Nano. Its pins are ordered to match the Nano's pin order, so most connections are short, straight traces.</li>
+<li>The <strong>power section</strong> (barrel jack, fuse and L7805 regulator) is in the bottom-right corner. Its 9 V input and 5 V traces are 40 mil wide. The layout leaves room for a TO-220 heatsink, but the board was built and tested without one.</li>
+<li>The <strong>audio section</strong> (LM386, volume pot, filter and output parts) is in the top-right, and the speaker header (J3) is on the right edge.</li>
+<li>The <strong>ribbon header (J2)</strong> to the team hub board is on the top edge.</li>
+<li>The <strong>debug parts</strong> (debug LED, power LED, button, test points) are along the bottom.</li>
+</ul>
+<p><strong>Routing:</strong> Right-side Nano pins are routed on the bottom layer. Left-side pins are routed on the top layer around the end of the Nano. Every trace stays on one layer, so the board has no vias. The worst-case current draw is about 450 mA (see the Power Budget page), so 40 mil power traces are enough for 0.5 oz copper.</p>
 <p><strong>Verification:</strong> KiCad's Design Rules Check passes with <strong>0 errors and 0 unconnected items</strong>, using the Peralta mill rules. The schematic parity check also passes, and the Gerber files pass the design-for-manufacturing check with no errors. My initials (<strong>DB</strong>) are on the top copper layer.</p>
-<p>[PCB top layer]<img width="2524" height="2524" alt="DB_PCB_Top" src="https://github.com/user-attachments/assets/6c6057b2-560d-4944-b51e-34dd5e3feb72" /></p>
+<h2 id="kicad-layout">KiCad Layout</h2>
 <p><strong>Figure 1:</strong> Top copper layer (F.Cu) with ground pour.</p>
-<p>[PCB bottom layer]<img width="2524" height="2524" alt="DB_PCB_Bottom" src="https://github.com/user-attachments/assets/6712af7e-b259-4afa-9459-cb5d4f08d3ae" /></p>
+<p><img width="2524" height="2524" alt="pcb-layout-front" src="https://github.com/user-attachments/assets/fdddff58-1c4f-4f8e-b1a8-0777200893b0" /></p>
 <p><strong>Figure 2:</strong> Bottom copper layer (B.Cu) with ground pour, viewed from the top of the board.</p>
+<p><img width="2524" height="2524" alt="pcb-layout-back" src="https://github.com/user-attachments/assets/9614a3fa-76a5-4b3f-ad14-bc1af1e2b3d0" /></p>
+<p><strong>Figure 3:</strong> KiCad 3D render, front of the board.</p>
+<p><img width="1427" height="1766" alt="pcb-render-front" src="https://github.com/user-attachments/assets/9af8fb4a-56e5-4784-9858-3feb52acd8ab" /></p>
+<p><strong>Figure 4:</strong> KiCad 3D render, back of the board.</p>
+<p><img width="1427" height="1766" alt="pcb-render-back" src="https://github.com/user-attachments/assets/c599d3cd-7763-423e-9720-0c47cac466d9" /></p>
+<h2 id="physical-board">Physical Board</h2>
+<p><strong>Figure 5:</strong> Milled PCB before soldering.</p>
+<p><img width="1627" height="1587" alt="plain-pcb" src="https://github.com/user-attachments/assets/224b41d4-cf59-49a5-8aee-01929ac182e2" /></p>
+<p><strong>Figure 6:</strong> Finished PCB after soldering and testing, front.</p>
+<p><img width="2089" height="1532" alt="PCB-front" src="https://github.com/user-attachments/assets/892c9c2b-4146-474b-8602-3afb1de6c87e" /></p>
+<p><strong>Figure 7:</strong> Finished PCB after soldering and testing, back.</p>
+<p><img width="2141" height="1397" alt="PCB-back" src="https://github.com/user-attachments/assets/3bd05f06-986e-47d6-b903-61b914dc4c90" /></p>
 <h2 id="resources">Resources</h2>
 <ul>
 <li>The PCB layout (top and bottom layers) as a PDF is available <a href="https://github.com/user-attachments/files/34603415/DB_PCB_Layout.pdf">here</a></li>
