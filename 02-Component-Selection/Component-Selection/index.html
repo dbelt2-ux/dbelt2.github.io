@@ -606,9 +606,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-of-selected-components" class="md-nav__link">
+  <a href="#final-major-components" class="md-nav__link">
     <span class="md-ellipsis">
-      Summary of Selected Components
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prices-are-quantity-1-prices-checked-in-october-2026-and-may-change-passive-components-connectors-and-headers-are-listed-on-the-bom-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prices are quantity-1 prices checked in October 2026 and may change. Passive components, connectors and headers are listed on the BOM page.
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-pin-configuration-pic18f57q43" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Pin Configuration (PIC18F57Q43)
     </span>
   </a>
   
@@ -940,9 +958,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-of-selected-components" class="md-nav__link">
+  <a href="#final-major-components" class="md-nav__link">
     <span class="md-ellipsis">
-      Summary of Selected Components
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prices-are-quantity-1-prices-checked-in-october-2026-and-may-change-passive-components-connectors-and-headers-are-listed-on-the-bom-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prices are quantity-1 prices checked in October 2026 and may change. Passive components, connectors and headers are listed on the BOM page.
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-pin-configuration-pic18f57q43" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Pin Configuration (PIC18F57Q43)
     </span>
   </a>
   
@@ -1047,8 +1083,8 @@
 </thead>
 <tbody>
 <tr>
-<td><img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  <strong>Option 1:</strong> <a href="https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r">PUI Audio AS04008PO-2-R 8 Ω speaker (40 × 28 mm)</a> <br> $3.57 / each</td>
-<td>• 8 Ω impedance matches the PAM8302A's 1.5 W rating <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet</td>
+<td><img width="273" height="421" alt="Screenshot 2026-10-16 163255" src="https://github.com/user-attachments/assets/15fb562c-0aac-4453-9259-d1e3b0f29770" />  <strong>Option 1:</strong> <a href="https://puiaudio.com/product/speakers-and-receivers/as04008po-2-r">PUI Audio AS04008PO-2-WR-R 8 Ω speaker (40 × 28 mm)</a> <br> $3.57 / each</td>
+<td>• 8 Ω impedance matches the LM386's rated 8 Ω load <br> • 1 W rated, 2 W maximum input, so it can't be overdriven by the amp <br> • Loud for its size (84 dB SPL) <br> • Wide 450 Hz–20 kHz frequency range covers chime and alert tones <br> • Small oval shape fits easily inside the feeder enclosure <br> • Full manufacturer datasheet</td>
 <td>• Highest cost of the three options <br> • Weaker low-frequency response (below 450 Hz) because of its small size</td>
 </tr>
 <tr>
@@ -1073,7 +1109,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Choice:</strong> Option 1, the PUI Audio AS04008PO-2-R</p>
+<p><strong>Choice:</strong> Option 1, the PUI Audio AS04008PO-2-WR-R</p>
 <p><strong>Rationale:</strong> The 8 Ω impedance matches the LM386’s rated load. Its 1 W rating (2 W maximum) is about three times the LM386’s 325 mW output, so it can never be overdriven. At 84 dB SPL it is loud enough to get a pet’s attention across a room, and its small 40 × 28 mm size fits inside the feeder. It costs a little more than the Adafruit options, but it has the most complete datasheet for designing the board.</p>
 <hr />
 <h2 id="voltage-regulator-5v-rail">Voltage Regulator (5V Rail)</h2>
@@ -1090,7 +1126,7 @@
 <tr>
 <td><img width="539" height="500" alt="Screenshot 2026-10-16 163950" src="https://github.com/user-attachments/assets/b4dc94f5-395a-4773-8ba4-3fd7dc409b4a" /> <strong>Option 1:</strong> <a href="https://www.mouser.com/c/?q=OKI-78SR-5%2F1.5-W36-C">Murata OKI-78SR-5/1.5-W36-C switching regulator, 5V 1.5A</a> <br> $6.00 / each</td>
 <td>• Switching regulator, about 90% efficient, so little heat and no heatsink needed <br> • 1.5 A output gives plenty of margin over my about 0.5 A load <br> • Wide 7–36V input works with the 9V supply <br> • Drop-in pin replacement for a 7805 (3-pin through-hole SIP) <br> • Draws less current from the 9V supply than a linear regulator</td>
-<td>• About 10× the cost of a 7805 <br> • Switching regulators add some output ripple and noise <br> • Taller package takes more vertical space</td>
+<td>• About 5–6× the cost of a 7805 <br> • Switching regulators add some output ripple and noise <br> • Taller package takes more vertical space</td>
 </tr>
 <tr>
 <td>Solution</td>
@@ -1098,7 +1134,7 @@
 <td>Cons</td>
 </tr>
 <tr>
-<td><img width="636" height="642" alt="Screenshot 2026-10-16 164355" src="https://github.com/user-attachments/assets/be3f9562-9700-4d84-a39f-54ef5b44fe65" /> <strong>Option 2:</strong> <a href="https://www.digikey.com/en/products/result?keywords=L7805CV">STMicroelectronics L7805CV linear regulator, 5V 1.5A (TO-220)</a> <br> $0.60 / each</td>
+<td><img width="636" height="642" alt="Screenshot 2026-10-16 164355" src="https://github.com/user-attachments/assets/be3f9562-9700-4d84-a39f-54ef5b44fe65" /> <strong>Option 2:</strong> <a href="https://www.digikey.com/en/products/result?keywords=L7805CV">STMicroelectronics L7805CV linear regulator, 5V 1.5A (TO-220)</a> <br> $1.08 / each</td>
 <td>• Very cheap and easy to find <br> • Very simple circuit: only two capacitors needed <br> • Clean, low-noise output <br> • TO-220 through-hole is easy to solder</td>
 <td>• Linear: wastes (9V − 5V) × load current as heat, about 1.8 W at my load <br> • Would need a heatsink to stay within safe temperature <br> • Draws the full load current from the 9V supply, so the supply works harder <br> • 2V dropout</td>
 </tr>
@@ -1115,7 +1151,7 @@
 </tbody>
 </table>
 <p><strong>Choice:</strong> Option 2, the STMicroelectronics L7805CV</p>
-<p><strong>Rationale:</strong> My 5V rail needs about 429 mA including a 25% safety margin (see the Power Budget page), well under the L7805’s 1.5 A rating. A linear regulator produces a clean, low-noise output with no switching ripple, which matters for an audio circuit. The L7805 only needs input and output capacitors, comes in an easy-to-solder TO-220 package, and is the cheapest option ($1.08). It does waste about 1.8 W as heat at my worst-case load, so I am adding a TO-220 heatsink and using a 9V supply instead of 12V to keep that heat down. The OKI-78SR would run cooler, but it costs about 5–6× more. The Pololu module costs over 10× more and is a pre-built module instead of a single component.</p>
+<p><strong>Rationale:</strong> My 5V rail needs about 429 mA including a 25% safety margin (see the Power Budget page), well under the L7805’s 1.5 A rating. A linear regulator produces a clean, low-noise output with no switching ripple, which matters for an audio circuit. The L7805 only needs input and output capacitors, comes in an easy-to-solder TO-220 package, and is the cheapest option ($1.08). It does waste about 1.8 W as heat at my worst-case load, so I used a 9V supply instead of 12V to keep that heat down. The board was built and tested without a heatsink; adding one is listed as a Version 2.0 improvement. The OKI-78SR would run cooler, but it costs about 5–6× more. The Pololu module costs over 10× more and is a pre-built module instead of a single component.</p>
 <hr />
 <h2 id="external-power-supply">External Power Supply</h2>
 <p><strong>Individual Subsystem: Audio</strong></p>
@@ -1158,7 +1194,7 @@
 <p><strong>Choice:</strong> Option 1, the Adafruit 63 9V 1A wall adapter</p>
 <p><strong>Rationale:</strong> A pet feeder runs continuously, so a wall supply makes more sense than a battery. A 9V battery would last only about 1.4 hours at worst-case load. The Adafruit adapter provides 9V at 1 A, which is more than twice the 0.44 A my regulator draws at worst case, so it has plenty of headroom. It is UL listed, uses a standard barrel plug, and costs half as much as the CUI adapter. A 9V supply was chosen over 12V because it keeps the L7805's heat lower.</p>
 <hr />
-<h2 id="summary-of-selected-components">Summary of Selected Components</h2>
+<h2 id="final-major-components">Final Major Components</h2>
 <table>
 <thead>
 <tr>
@@ -1170,6 +1206,12 @@
 </thead>
 <tbody>
 <tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Microchip</td>
+<td>Provided by class</td>
+</tr>
+<tr>
 <td>Audio Amplifier</td>
 <td>LM386N-1/NOPB</td>
 <td>Texas Instruments</td>
@@ -1177,7 +1219,7 @@
 </tr>
 <tr>
 <td>Speaker</td>
-<td>AS04008PO-2-R</td>
+<td>AS04008PO-2-WR-R</td>
 <td>PUI Audio</td>
 <td>$3.57</td>
 </tr>
@@ -1201,7 +1243,63 @@
 </tr>
 </tbody>
 </table>
-<p><em>Prices are quantity-1 prices checked in October 2026 and may change.</em></p>
+<h2 id="prices-are-quantity-1-prices-checked-in-october-2026-and-may-change-passive-components-connectors-and-headers-are-listed-on-the-bom-page"><em>Prices are quantity-1 prices checked in October 2026 and may change. Passive components, connectors and headers are listed on the BOM page.</em></h2>
+<h2 id="microcontroller-pin-configuration-pic18f57q43">Microcontroller Pin Configuration (PIC18F57Q43)</h2>
+<p>This project does not use MCC. All pins and the clock are configured directly in <code>main.c</code> using the PIC's registers (ANSEL = digital/analog, TRIS = input/output). The table below lists every pin and setting used by the audio subsystem.</p>
+<table>
+<thead>
+<tr>
+<th>Pin / Setting</th>
+<th>Function</th>
+<th>Direction</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clock</td>
+<td>Internal HFINTOSC, 64 MHz</td>
+<td>—</td>
+<td>System clock, set with <code>#pragma config RSTOSC = HFINTOSC_64MHZ</code></td>
+</tr>
+<tr>
+<td>RC3</td>
+<td>Digital output (software square wave)</td>
+<td>Output</td>
+<td>Generates the chime and alert tones sent to the LM386 input</td>
+</tr>
+<tr>
+<td>RB0</td>
+<td>Digital input</td>
+<td>Input</td>
+<td>Feeding chime signal from AJ's board (ribbon pin 1)</td>
+</tr>
+<tr>
+<td>RB1</td>
+<td>Digital input</td>
+<td>Input</td>
+<td>Alert tone signal from AJ's board (ribbon pin 2)</td>
+</tr>
+<tr>
+<td>RD3</td>
+<td>Digital output</td>
+<td>Output</td>
+<td>Red debug LED, on while a sound is playing</td>
+</tr>
+<tr>
+<td>RD4</td>
+<td>Digital input</td>
+<td>Input</td>
+<td>Debug pushbutton, plays a steady 1 kHz test tone</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>—</td>
+<td>—</td>
+<td>Shared ground with AJ's board (ribbon pin 8)</td>
+</tr>
+</tbody>
+</table>
 
 
 
