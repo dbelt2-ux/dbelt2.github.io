@@ -30,11 +30,11 @@ Both signals are 5V digital, one pin each. Every ribbon cable pin connects direc
 
 ## Block Diagram
 
-<img width="1234" height="1500" alt="block-diagram (1)" src="https://github.com/user-attachments/assets/43612203-29f3-44c5-a034-70b263ff84b4" />
+<img width="1234" height="1502" alt="Block-diagram" src="https://github.com/user-attachments/assets/c7742b86-cfe2-46ac-aaa7-da6a7f9bbddb" />
 
 
 
-**Source files:** [block-diagram-source.zip](https://github.com/user-attachments/files/35900451/block-diagram-source.zip)
+**Source files:** [Block-diagram-Source.zip](https://github.com/user-attachments/files/35918258/Block-diagram-Source.zip)
 
 
 
